@@ -1,0 +1,53 @@
+### GET /
+GET http://localhost:5000
+
+
+
+###
+POST http://localhost:5000/auth/register
+Content-Type: application/json
+
+{
+    "username":"Sarvesh",
+    "password":"password123"
+}
+
+###
+POST http://localhost:5000/auth/login
+Content-Type: application/json
+
+{
+    "username":"Sarvesh",
+    "password":"password123"
+}
+  
+
+### Fetch all todos GET /TODOS (PROTECTED)
+
+GET http://localhost:5000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU2MzAzOTQzLCJleHAiOjE3NTYzOTAzNDN9.wXuF1iGb9X2wksKdnbJ51EOxQBR97P29Bvpp9wftXw8
+
+
+### creates a new todo
+POST http://localhost:5000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU2MzAzNTk0LCJleHAiOjE3NTYzODk5OTR9.xcQIKeUw0zB4Vdx_7vM57N2alwIKG-Sih-eA2Pua8Cc
+Content-Type: application/json
+
+{
+    "task":"Finish coding the project"
+}
+
+### update a todo PUT / TODOS/ :ID (protected)
+
+PUT http://localhost:5000/todos/2?page=4
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU2MzAzOTQzLCJleHAiOjE3NTYzOTAzNDN9.wXuF1iGb9X2wksKdnbJ51EOxQBR97P29Bvpp9wftXw8
+Content-Type:  application/json
+
+{
+    "completed":1
+}
+
+### delete a todo
+DELETE http://localhost:5000/todos/2?page=4
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU2MzAzOTQzLCJleHAiOjE3NTYzOTAzNDN9.wXuF1iGb9X2wksKdnbJ51EOxQBR97P29Bvpp9wftXw8
+

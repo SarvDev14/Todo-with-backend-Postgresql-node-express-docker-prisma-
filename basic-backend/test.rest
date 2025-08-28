@@ -1,0 +1,21 @@
+### TEST GET / WEBSITE
+GET http://localhost:8383
+
+### TEST GET / dashboard WEBSITE 
+GET http://localhost:8383/dashboard
+
+
+### DATA ENDPOINT
+GET http://localhost:8383/app/data
+
+### DATA ENDPOINT FOR ADDING A USER
+POST http://localhost:8383/app/data
+Content-Type: application/json
+
+{
+    "name":"SRK"
+}
+
+
+### DATA ENDPOINT for delete
+DELETE  http://localhost:8383/app/data
